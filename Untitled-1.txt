@@ -1,0 +1,9 @@
+
+Parul-University-Website/
+│
+├── index.html
+├── main.js
+│
+└── css/
+    └── style.css
+
